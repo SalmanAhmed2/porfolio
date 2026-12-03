@@ -307,6 +307,134 @@ export const projects: Project[] = [
     featured: false,
     layout: 'split-right',
   },
+  {
+    id: 'ntsuites',
+    number: '10',
+    title: 'NTSuites',
+    category: 'AI Integration / Claude Connector',
+    description:
+      'A custom Claude connector for NTSuites — a North Texas provider of private salon, beauty, wellness and office suites — built on Laravel and Core PHP so the business can work with its data through Claude.',
+    overview:
+      'NTSuites rents private suites across Southlake, North Richland Hills and Fort Worth Alliance with 24/7 keyless access, conference room booking and a tenant app. The custom Claude connector exposes the business’s data and operations to Claude through secure, structured API endpoints.',
+    problem:
+      'The team needed a way to query and act on suite, tenant and booking information conversationally, without switching between multiple admin tools and manual lookups.',
+    solution:
+      'Built a custom Claude connector backed by Laravel and Core PHP services, exposing well-defined tools and secure endpoints that let Claude read and work with NTSuites business data.',
+    contribution:
+      'Designed and developed the connector end to end — tool definitions, Laravel and Core PHP API endpoints, authentication, and integration with the existing NTSuites systems.',
+    technologies: ['Laravel', 'Core PHP', 'Claude', 'MCP'],
+    features: [
+      'Custom Claude connector',
+      'Secure API endpoints',
+      'Suite and tenant data access',
+      'Booking information queries',
+      'Connector authentication',
+      'Laravel and Core PHP integration',
+    ],
+    liveUrl: 'https://ntsuites.com/',
+    image: '/projects/ntsuites.png',
+    screenshots: ['/projects/ntsuites.png'],
+    visualStyle: 'enterprise',
+    featured: false,
+    layout: 'split-left',
+  },
+  {
+    id: 'flipside-sports',
+    number: '11',
+    title: 'Flipside Sports',
+    category: 'Sports / Social Platform',
+    description:
+      'A social sports platform where athletes create digital trading cards, showcase stats and highlights, enter video competitions and climb an XP leaderboard driven by fan votes.',
+    overview:
+      'Flipside Sports brings athletes, fans and sports communities together in one platform — from baseball and basketball to cheerleading and motocross — with personalized athlete cards, follow-based fan bases and sport-specific video competitions.',
+    problem:
+      'Athletes at every level lacked a dedicated place to showcase achievements, build a following and get recognized, while the platform needed a reliable backend and admin tooling to run competitions and moderate content.',
+    solution:
+      'Built a Laravel REST API powering athlete profiles, trading cards, competitions, voting and leaderboards, plus a Vue.js admin dashboard for managing users, competitions and content.',
+    contribution:
+      'Worked on the Laravel backend API — endpoints, business logic and data models — and built features in the Vue.js admin dashboard for platform management.',
+    technologies: ['Laravel', 'Vue.js', 'REST API'],
+    features: [
+      'Athlete digital trading cards',
+      'Sport-specific video competitions',
+      'Fan voting',
+      'XP leaderboard',
+      'Follow system',
+      'Admin dashboard',
+      'Content management',
+    ],
+    liveUrl: 'https://flipside-sports.com/',
+    image: '/projects/flipside-sports.png',
+    screenshots: ['/projects/flipside-sports.png'],
+    visualStyle: 'futuristic',
+    featured: false,
+    layout: 'split-right',
+  },
+  {
+    id: 'ai-incident-report',
+    number: '12',
+    title: 'AI Incident Report',
+    category: 'AI / Security Operations',
+    description:
+      'Field Report AI — a platform for security teams that turns on-site information into clear, professional incident reports using AI, with a supervisor dashboard for review and approvals.',
+    overview:
+      'A field operations platform for security professionals and supervisors covering incident reporting, daily activity reports, photo capture, task assignment and team oversight — with AI generating complete reports from a few guided answers.',
+    problem:
+      'Officers spent too much time writing incident reports by hand, producing inconsistent quality, while supervisors needed one place to review, edit and approve reports from the field.',
+    solution:
+      'Built a Laravel backend that asks the user guided questions — what, where, when, how and other key details — and uses AI to generate a structured incident report, alongside a Vue.js admin dashboard for supervisors.',
+    contribution:
+      'Developed the Laravel backend including the AI report generation flow, and built features in the Vue.js admin dashboard for reviewing and managing reports.',
+    technologies: ['Laravel', 'Vue.js', 'AI / LLM'],
+    features: [
+      'AI-generated incident reports',
+      'Guided what/where/when/how questionnaire',
+      'Daily activity reports',
+      'Photo and file capture',
+      'Task assignment',
+      'Supervisor dashboard',
+      'Report review and approvals',
+    ],
+    liveUrl: 'https://ai-incident-report-landing.vercel.app/',
+    image: '/projects/field-report-ai.png',
+    screenshots: ['/projects/field-report-ai.png'],
+    visualStyle: 'crm',
+    featured: false,
+    layout: 'split-left',
+  },
+  {
+    id: 'murge-world',
+    number: '13',
+    title: 'Murge World',
+    category: 'Social Platform / Marketplace',
+    description:
+      'An all-in-one social platform to discover people, events and places on one map — combining social media, a marketplace, event management, chat, video calling and live streaming.',
+    overview:
+      'Murge World brings social networking, buying and selling, events and real-time communication into a single Next.js web app powered by Firebase, with an admin dashboard for platform analytics.',
+    problem:
+      'Users were spread across separate apps for social posts, local listings, events and calls, and the platform needed real-time communication features plus visibility into how the community was growing.',
+    solution:
+      'Built a Next.js frontend integrated with Firebase for real-time data and chat, added video calling and live streaming, and developed an admin dashboard with platform analytics.',
+    contribution:
+      'Developed the Next.js frontend, implemented the video calling and live streaming features, and built the analytics views in the admin dashboard.',
+    technologies: ['Next.js', 'Firebase'],
+    features: [
+      'Social media feed',
+      'Marketplace for sale',
+      'Event management',
+      'Real-time chat',
+      'Video calling',
+      'Live streaming',
+      'Admin analytics dashboard',
+      'Firebase integration',
+    ],
+    liveUrl: 'https://murgeworld.com/login',
+    image: '/projects/murge-world.png',
+    screenshots: ['/projects/murge-world.png'],
+    visualStyle: 'fintech',
+    featured: false,
+    layout: 'split-right',
+  },
 ]
 
 export function getProjectById(id: string): Project | undefined {
